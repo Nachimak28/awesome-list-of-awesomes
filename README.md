@@ -192,6 +192,7 @@ There are multiple lists for certain topics which may or may not have common lin
     * [Autonomous Vehicles (FSD) link 1](https://github.com/manfreddiaz/awesome-autonomous-vehicles)
     * [Autonomous Vehicles (FSD) link 2](https://github.com/daohu527/awesome-self-driving-car)
 * [Robotics](https://github.com/kiloreux/awesome-robotics)
+* [Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 * [Curriculum Learning](https://github.com/Openning07/awesome-curriculum-learning)
 * Causal Inference/ML
     * [Causal Inference/ML Link 1](https://github.com/rguo12/awesome-causality-algorithms)
